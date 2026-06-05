@@ -1,0 +1,5 @@
+{
+    "playwrightBdd.configPath": "playwright.config.ts",
+    "playwrightBdd.stepsFolder": ".",
+    "playwrightBdd.featureFolder": "features"
+}
